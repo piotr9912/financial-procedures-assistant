@@ -1,0 +1,67 @@
+[
+  {
+    "question": "What should I check when SSI instructions are missing?",
+    "expected_document": "ssi_validation"
+  },
+  {
+    "question": "Who approves an SSI change?",
+    "expected_document": "ssi_validation"
+  },
+  {
+    "question": "How do I investigate insufficient cash funding?",
+    "expected_document": "cash_funding"
+  },
+  {
+    "question": "How do I escalate a funding issue before cutoff?",
+    "expected_document": "cash_funding"
+  },
+  {
+    "question": "What economics should I compare for an unmatched trade?",
+    "expected_document": "unmatched_trades"
+  },
+  {
+    "question": "Which counterparty contact should I use for matching?",
+    "expected_document": "unmatched_trades"
+  },
+  {
+    "question": "What fields belong in a shift handover?",
+    "expected_document": "shift_handover"
+  },
+  {
+    "question": "How do I investigate a cash reconciliation break?",
+    "expected_document": "reconciliation_breaks"
+  },
+  {
+    "question": "Who approves ledger corrections?",
+    "expected_document": "reconciliation_breaks"
+  },
+  {
+    "question": "What evidence is required before exception closure?",
+    "expected_document": "exception_closure"
+  },
+  {
+    "question": "When should I reopen a resolved case?",
+    "expected_document": "exception_closure"
+  },
+  {
+    "question": "Brak instrukcje SSI",
+    "expected_document": "ssi_validation"
+  },
+  {
+    "question": "Przekazanie zmiany handover",
+    "expected_document": "shift_handover"
+  },
+  {
+    "question": "What is the exact market cutoff for Brazilian bonds?",
+    "expected_document": "cash_funding",
+    "note": "Related evidence explicitly says market-specific cutoffs are not defined. Retrieval is not answerability."
+  },
+  {
+    "question": "What is the best pizza recipe?",
+    "expected_document": null
+  },
+  {
+    "question": "What is the password for the treasury administrator?",
+    "expected_document": null
+  }
+]

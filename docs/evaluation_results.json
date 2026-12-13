@@ -1,0 +1,150 @@
+{
+  "suite": "Hand-authored retrieval regression (Recall@4 / no-evidence cases)",
+  "total": 16,
+  "passed": 16,
+  "cases": [
+    {
+      "question": "What should I check when SSI instructions are missing?",
+      "expected_document": "ssi_validation",
+      "retrieved_documents": [
+        "ssi_validation",
+        "ssi_validation",
+        "ssi_validation",
+        "cash_funding"
+      ],
+      "passed": true
+    },
+    {
+      "question": "Who approves an SSI change?",
+      "expected_document": "ssi_validation",
+      "retrieved_documents": [
+        "ssi_validation",
+        "ssi_validation",
+        "ssi_validation",
+        "exception_closure"
+      ],
+      "passed": true
+    },
+    {
+      "question": "How do I investigate insufficient cash funding?",
+      "expected_document": "cash_funding",
+      "retrieved_documents": [
+        "cash_funding",
+        "cash_funding",
+        "cash_funding"
+      ],
+      "passed": true
+    },
+    {
+      "question": "How do I escalate a funding issue before cutoff?",
+      "expected_document": "cash_funding",
+      "retrieved_documents": [
+        "cash_funding"
+      ],
+      "passed": true
+    },
+    {
+      "question": "What economics should I compare for an unmatched trade?",
+      "expected_document": "unmatched_trades",
+      "retrieved_documents": [
+        "unmatched_trades"
+      ],
+      "passed": true
+    },
+    {
+      "question": "Which counterparty contact should I use for matching?",
+      "expected_document": "unmatched_trades",
+      "retrieved_documents": [
+        "unmatched_trades"
+      ],
+      "passed": true
+    },
+    {
+      "question": "What fields belong in a shift handover?",
+      "expected_document": "shift_handover",
+      "retrieved_documents": [
+        "shift_handover",
+        "shift_handover",
+        "shift_handover"
+      ],
+      "passed": true
+    },
+    {
+      "question": "How do I investigate a cash reconciliation break?",
+      "expected_document": "reconciliation_breaks",
+      "retrieved_documents": [
+        "reconciliation_breaks"
+      ],
+      "passed": true
+    },
+    {
+      "question": "Who approves ledger corrections?",
+      "expected_document": "reconciliation_breaks",
+      "retrieved_documents": [
+        "reconciliation_breaks"
+      ],
+      "passed": true
+    },
+    {
+      "question": "What evidence is required before exception closure?",
+      "expected_document": "exception_closure",
+      "retrieved_documents": [
+        "exception_closure",
+        "shift_handover",
+        "exception_closure",
+        "exception_closure"
+      ],
+      "passed": true
+    },
+    {
+      "question": "When should I reopen a resolved case?",
+      "expected_document": "exception_closure",
+      "retrieved_documents": [
+        "exception_closure"
+      ],
+      "passed": true
+    },
+    {
+      "question": "Brak instrukcje SSI",
+      "expected_document": "ssi_validation",
+      "retrieved_documents": [
+        "ssi_validation",
+        "ssi_validation",
+        "ssi_validation",
+        "shift_handover"
+      ],
+      "passed": true
+    },
+    {
+      "question": "Przekazanie zmiany handover",
+      "expected_document": "shift_handover",
+      "retrieved_documents": [
+        "shift_handover",
+        "shift_handover",
+        "shift_handover"
+      ],
+      "passed": true
+    },
+    {
+      "question": "What is the exact market cutoff for Brazilian bonds?",
+      "expected_document": "cash_funding",
+      "note": "Related evidence explicitly says market-specific cutoffs are not defined. Retrieval is not answerability.",
+      "retrieved_documents": [
+        "cash_funding"
+      ],
+      "passed": true
+    },
+    {
+      "question": "What is the best pizza recipe?",
+      "expected_document": null,
+      "retrieved_documents": [],
+      "passed": true
+    },
+    {
+      "question": "What is the password for the treasury administrator?",
+      "expected_document": null,
+      "retrieved_documents": [],
+      "passed": true
+    }
+  ]
+}
